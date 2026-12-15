@@ -1,0 +1,14 @@
+:root { color-scheme: dark; --bg: #0b1020; --panel: #121a2d; --text: #eef2ff; --muted: #aab5d3; --accent: #8de1c2; }
+* { box-sizing: border-box; }
+body { margin: 0; background: radial-gradient(circle at top right, #1a2c46, var(--bg) 42%); color: var(--text); font: 16px/1.6 system-ui, sans-serif; }
+.shell { width: min(1080px, calc(100% - 40px)); margin: 0 auto; padding: 80px 0 36px; }
+.hero { max-width: 720px; margin-bottom: 48px; }
+.eyebrow, .tag { color: var(--accent); text-transform: uppercase; letter-spacing: .12em; font-size: .75rem; font-weight: 700; }
+h1 { font-size: clamp(2.5rem, 7vw, 5.2rem); line-height: 1.02; letter-spacing: -.05em; margin: 12px 0 20px; }
+.intro { color: var(--muted); font-size: 1.15rem; }
+.projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; }
+.card { background: color-mix(in srgb, var(--panel) 90%, transparent); border: 1px solid #2a3856; border-radius: 18px; padding: 24px; min-height: 250px; display: flex; flex-direction: column; }
+.card h2 { font-size: 1.35rem; margin: 18px 0 8px; }
+.card p { color: var(--muted); margin: 0 0 24px; }
+a { color: var(--accent); font-weight: 700; text-decoration: none; margin-top: auto; } a:hover { text-decoration: underline; }
+footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid #2a3856; }
